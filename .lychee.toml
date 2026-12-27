@@ -20,6 +20,8 @@ exclude = [
   "^https://tieba\\.baidu\\.com/",
   "^https://forum\\.gamer\\.com\\.tw/",
   "^https://kyoani\\.cn/",
+  "^https://(www\\.)?anitabi\\.jp/",
+  "^https://iopn\\.library\\.illinois\\.edu/",
   "^https://doi\\.org/10\\.15755/jfs\\.2017\\.\\.40\\.345$",
 ]
 
