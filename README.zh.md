@@ -130,6 +130,7 @@
 
 ## 社区
 
+- [凉宫春日应援团（`haruyuki.cn`）](https://haruyuki.cn/news/)（[春日画廊](https://haruyuki.cn/art/) · [春日文库](https://haruyuki.cn/novel/) · [春日试卷中心](https://haruyuki.cn/exam/) · [团员手册](https://haruyuki.cn/news/handbook) · [哔哩哔哩](https://space.bilibili.com/201296348) · [X](https://x.com/Haruhi_FanClub)） - 活跃的中文凉宫春日同好社团，运营资讯与二创门户、各地线下《消失》观影会及开发者黑客松。
 - [百度贴吧：凉宫春日吧](https://tieba.baidu.com/f?kw=%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5) - 简体中文核心粉丝讨论社区。
 - [巴哈姆特：凉宫春日系列哈啦板](https://forum.gamer.com.tw/B.php?bsn=40012) - 繁体中文作品讨论、官网异变记录与圣地巡礼分享版。
 - [KyoAni.cn（粳米团子）](https://kyoani.cn/) - 中文京都动画同好站，聚合国内社区活动与研究项目。
@@ -138,6 +139,10 @@
 
 ## 同人项目与怀旧归档
 
+- [《射手座之日》网页版星舰对战游戏](https://star.haruyuki.cn/)（[GitHub `Haruhi-Labs/TDOS`](https://github.com/Haruhi-Labs/TDOS)） - 还原电脑研究社同名舰队对战游戏的实时网页对战版，支持 8 名指挥官技能、视野侦察博弈、AI 分级对战与 WebSocket 联机。
+- [凉宫春日黑客松游戏与互动站点矩阵](https://loop.haruyuki.cn/)（[无尽八月模拟器](https://loop.haruyuki.cn/) · [漫无止境的五月（CRT 文字冒险）](https://crt.haruyuki.cn/) · [动画制作人](https://producer.haruyuki.cn/) · [Live2D 演出舞台](https://live2d.haruyuki.cn/) · [春日语音工坊](https://haruyuki.cn/voice/tts)） - 应援团开发的开源与创意网页项目，涵盖终端循环模拟、复古文字冒险、动画企画模拟、Live2D 舞台及角色语音合成工具。
+- [SOS 团员档案风格 GitHub 资料卡（`harufan.com`）](https://harufan.com/)（[GitHub `sosg-gitcard`](https://github.com/Haruhi-Labs/sosg-gitcard)） - 将 GitHub 主页域名替换为 `harufan.com/<username>` 即可生成的 SOS 团员档案卡片。
+- [Haruhi-Labs 与 HaruhiFanClub 开源仓库群](https://github.com/Haruhi-Labs)（[`haruhifanclub-website`](https://github.com/Haruhi-Labs/haruhifanclub-website) · [`Excel2RpyScript`](https://github.com/Haruhi-Labs/Excel2RpyScript) · [`HaruhiFanClub`](https://github.com/HaruhiFanClub) · [`MCHaruhiServer`](https://github.com/HaruhiFanClub/MCHaruhiServer) · [`haruhimod`](https://github.com/HaruhiFanClub/haruhimod)） - 应援团 Vue + Rust 全站单仓、Galgame 表格转 Ren'Py 脚本工具及《我的世界》凉宫春日世界服务器与模组。
 - [`haruhi.tv` 季节性彩蛋时光机存档（Wayback Machine）](https://web.archive.org/web/*/https://www.haruhi.tv/) - 保存历年 8 月 17–31 日“漫无止境的八月”及 12 月 18 日长门有希 `READY?` 终端画面历史快照。`[JA]`
 - [`endless-endless-eight`](https://github.com/likeablob/endless-endless-eight) - GitHub 上的开源《漫无止境的八月》网页互动致敬项目。`[EN]`
 - [Neocities `haruhi` 标签目录](https://neocities.org/browse?tag=haruhi) - 收录世界各地粉丝手工制作的独立网页与角色神龛站。`[EN]`

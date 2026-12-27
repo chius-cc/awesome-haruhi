@@ -132,12 +132,17 @@ Curated resources for **The Melancholy of Haruhi Suzumiya**, **The Disappearance
 
 - [r/Haruhi](https://www.reddit.com/r/Haruhi/) - Primary English-speaking subreddit for series news, art, and discussion.
 - [r/kyoani](https://www.reddit.com/r/kyoani/) - Studio-wide English community covering Kyoto Animation works.
+- [Haruhi Suzumiya Fan Club (`haruyuki.cn`)](https://haruyuki.cn/news/) ([Art Gallery](https://haruyuki.cn/art/) · [Fanfiction Library](https://haruyuki.cn/novel/) · [SOS Exam Center](https://haruyuki.cn/exam/) · [Member Handbook](https://haruyuki.cn/news/handbook) · [Bilibili](https://space.bilibili.com/201296348) · [X](https://x.com/Haruhi_FanClub)) - Active Chinese fan collective running news, creative portals, nationwide *Disappearance* screenings, and developer hackathons. `[ZH]`
 - [KyoAni.cn](https://kyoani.cn/) - Chinese Kyoto Animation community hub linking fan projects and pilgrimage initiatives. `[ZH]`
 - [Baidu Tieba: Haruhi Suzumiya](https://tieba.baidu.com/f?kw=%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5) - Simplified Chinese discussion forum. `[ZH]`
 - [Bahamut: Haruhi Suzumiya Series](https://forum.gamer.com.tw/B.php?bsn=40012) - Traditional Chinese discussion board. `[ZH]`
 
 ## Fan Projects & Archives
 
+- [*The Day of Sagittarius* Web Game](https://star.haruyuki.cn/) ([GitHub `Haruhi-Labs/TDOS`](https://github.com/Haruhi-Labs/TDOS)) - Browser-based real-time fleet tactics game recreating the Computer Research Society's space battle game, featuring 8 commanders, fog-of-war recon, AI difficulty tiers, and WebSocket PvP. `[ZH]`
+- [Haruhi Hackathon Browser Games & Demos](https://loop.haruyuki.cn/) ([*Haruhi Loop* Simulator](https://loop.haruyuki.cn/) · [*SOS Terminal Mission*](https://crt.haruyuki.cn/) · [*Anime Producer*](https://producer.haruyuki.cn/) · [Live2D Stage](https://live2d.haruyuki.cn/) · [Voice Workshop](https://haruyuki.cn/voice/tts)) - Playable web tributes built by the fan club, spanning an *Endless Eight* terminal loop, CRT text adventure, anime committee sim, Live2D stage, and character TTS/RVC tools. `[ZH]`
+- [SOS Brigade GitHub Dossier Card (`harufan.com`)](https://harufan.com/) ([GitHub `sosg-gitcard`](https://github.com/Haruhi-Labs/sosg-gitcard)) - Generates an SOS Brigade member dossier card for any GitHub profile (`harufan.com/<username>`). `[ZH]`
+- [Haruhi-Labs & HaruhiFanClub Open-Source Projects](https://github.com/Haruhi-Labs) ([`haruhifanclub-website`](https://github.com/Haruhi-Labs/haruhifanclub-website) · [`Excel2RpyScript`](https://github.com/Haruhi-Labs/Excel2RpyScript) · [`HaruhiFanClub`](https://github.com/HaruhiFanClub) · [`MCHaruhiServer`](https://github.com/HaruhiFanClub/MCHaruhiServer) · [`haruhimod`](https://github.com/HaruhiFanClub/haruhimod)) - Vue + Rust community monorepo, Ren'Py script converter, and Minecraft *World of Haruhi* server mods. `[ZH]`
 - [`haruhi.tv` Seasonal Easter Egg Archive (Wayback Machine)](https://web.archive.org/web/*/https://www.haruhi.tv/) - Historical snapshots preserving the annual Aug 17–31 *Endless Eight* and Dec 18 *Disappearance* Yuki Nagato site changes. `[JA]`
 - [`endless-endless-eight`](https://github.com/likeablob/endless-endless-eight) - Open-source interactive *Endless Eight* web tribute on GitHub.
 - [Neocities `haruhi` Tag](https://neocities.org/browse?tag=haruhi) - Directory of handmade indie-web fan sites and shrines.
